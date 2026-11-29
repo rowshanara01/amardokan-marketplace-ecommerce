@@ -6,7 +6,7 @@
 
 ####   Features ####
 
-### 1.  Authentic Local Products
+#### 1.  Authentic Local Products
 - **100-count Dhakai Jamdani sarees**: GI-certified sarees hand-woven by the weavers of Rupganj.
 - **Rajshahi silk and cotton panjabis**: A premium panjabi collection for Eid and festivals.
 - **Pure Sundarbans honey and tea**: 100% organic lotus honey collected by honey gatherers (mowals), and orthodox black tea from Sreemangal.
