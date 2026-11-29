@@ -17,7 +17,7 @@
 - **Visual and voice search**: Find products by uploading a photo or using your voice.
 - **AI shopping assistant**: A 24/7 AI chatbot to help you while shopping.
 
-### 3. 👑 Admin Control Panel and Card Management
+### 3.  Admin Control Panel and Card Management
 - **Add and delete products**: Add new products or delete any product card from the admin panel.
 - **Delete from the home page**: Hover over a product to delete its card directly.
 - **Order list and invoice tracking**: View all customer orders and delivery details.
