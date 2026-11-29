@@ -22,7 +22,7 @@
 - **Delete from the home page**: Hover over a product to delete its card directly.
 - **Order list and invoice tracking**: View all customer orders and delivery details.
 
-### 4. 🔐 Admin Credentials and Vercel Configuration
+### 4.  Admin Credentials and Vercel Configuration
 - **Default login**:
   - **Email**: `admin@amardokan.com`
   - **Password**: `admin123`
