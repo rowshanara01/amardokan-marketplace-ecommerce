@@ -35,7 +35,7 @@
 
 > ⚠️ **Security note:** Change the default credentials before going live. Also keep in mind that `VITE_`-prefixed variables are bundled into the frontend code, so they are visible to anyone. For real production use, authenticate through a backend.
 
-#### 5. Dynamic Hero Banner
+#### 5. Dynamic Hero Banner ####
 - Click the **"Change Image"** button on the home page hero banner to upload any custom banner image and store it locally.
 
 ### 6. 🧾 Invoice and Printable Receipt
