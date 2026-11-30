@@ -38,7 +38,7 @@
 #### 5. Dynamic Hero Banner ####
 - Click the **"Change Image"** button on the home page hero banner to upload any custom banner image and store it locally.
 
-### 6. 🧾 Invoice and Printable Receipt
+#### 6. 🧾 Invoice and Printable Receipt
 - An invoice is generated automatically right after checkout. You can download it as a PDF or print it directly.
 
 #### 7.  Bilingual Support (Bengali and English)
