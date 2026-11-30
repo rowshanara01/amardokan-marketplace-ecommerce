@@ -92,4 +92,4 @@
 
 ---
 
-© 2026 **AmarDokan (AmarDokan AI)** — Crafted with ❤️ for Bangladeshi Heritage.
+© 2026 **AmarDokan (AmarDokan AI)** — Crafted with for Bangladeshi Heritage.
