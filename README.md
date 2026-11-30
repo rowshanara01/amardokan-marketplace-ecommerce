@@ -41,7 +41,7 @@
 ### 6. 🧾 Invoice and Printable Receipt
 - An invoice is generated automatically right after checkout. You can download it as a PDF or print it directly.
 
-### 7. 🌐 Bilingual Support (Bengali and English)
+### 7.  Bilingual Support (Bengali and English)
 - Switch between Bengali and English with a single click.
 
 ---
