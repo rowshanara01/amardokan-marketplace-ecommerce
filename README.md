@@ -46,7 +46,7 @@
 
 ---
 
-##h  Tech Stack
+####  Tech Stack ####
 
 - **Frontend framework**: React 18 with TypeScript
 - **Build tool**: Vite 5
