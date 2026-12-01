@@ -81,7 +81,7 @@
 
 ---
 
-####  Vercel Deployment Guide
+####  Vercel Deployment Guide ####
 
 1. Log in to [Vercel](https://vercel.com) and click **Import Repository**.
 2. Select **Vite** as the Framework Preset.
