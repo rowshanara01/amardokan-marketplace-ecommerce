@@ -29,8 +29,7 @@
 - **Vercel / Cloud deployment**:
   To set a custom admin email and password on Vercel, add these **Environment Variables**:
   ```env
-  VITE_ADMIN_EMAIL=your-custom-email@gmail.com
-  VITE_ADMIN_PASSWORD=your-secure-password
+ 
   ```
 
 >  **Security note:** Change the default credentials before going live. Also keep in mind that `VITE_`-prefixed variables are bundled into the frontend code, so they are visible to anyone. For real production use, authenticate through a backend.
