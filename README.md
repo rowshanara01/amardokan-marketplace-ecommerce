@@ -56,7 +56,7 @@
 
 ---
 
-##  Local Setup
+####  Local Setup
 
 1. Download or clone the project:
    ```bash
